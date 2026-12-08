@@ -11,6 +11,7 @@
 - [第5篇 · Task 5：从 Agent 记忆到用 SQL 查工作记录（P3、I4）](notes/task05-agent-memory-file-sql.md)
 - [第6篇 · Task 6：先核对检索结果，再让摘要跟上原文（D3、I5）](notes/task06-agentic-rag-ai-columns.md)
 - [第7篇 · Task 7：Skill 怎么长出来，换了线程怎么接着做（P4、I6）](notes/task07-skills-context-engineering.md)
+- [第8篇 · Task 8：找到旧记录，还要知道哪条现在有效（D4、I7）](notes/task08-agent-memory-powercontext.md)
 
 ## 课程来源
 
